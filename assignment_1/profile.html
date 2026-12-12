@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile: Praphul Dahal</title>
+  </head>
+  <body>
+    <header id="top">
+      <h1>Praphul</h1>
+      <p>Computer Engineering student at ACEM</p>
+
+      <nav>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#interests">Interests</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li>
+            <a
+              href="https://github.com/prafullofcode"
+              rel="noopener"
+              target="_blank"
+              >Github</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="about">
+        <h2>About</h2>
+        <img
+          src="images/profile.jpg"
+          alt="Profile Photo"
+          height="200"
+          width="200"
+        />
+        <p>
+          I am a third-year Computer Engineering student at the Advanced College
+          of Engineering and Management (ACEM). I am currently exploring web
+          development as part of my studies, learning to build interactive and
+          user-friendly websites while strengthening my frontend and backend
+          skills. Beyond coding, I have an interest in films and music,
+          especially playing the piano.
+        </p>
+      </section>
+
+      <section id="education">
+        <h2>Education</h2>
+        <table border="1">
+          <thead>
+            <tr>
+              <th>Level</th>
+              <th>Institution</th>
+              <th>Year</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Bachelor's in Computer Engineering</td>
+              <td>Advanced College of Engineering and Management (ACEM)</td>
+              <td>2024– present</td>
+            </tr>
+            <tr>
+              <td>+2 Science</td>
+              <td>Arniko College , Biratnagar</td>
+              <td>2022-2024</td>
+            </tr>
+            <tr>
+              <td>SEE</td>
+              <td>Eden National Boarding School</td>
+              <td>2022</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="interests">
+        <h2>Interests</h2>
+
+        <h3>Hobbies</h3>
+        <ul>
+          <li>Programming</li>
+          <li>Piano</li>
+          <li>Films</li>
+        </ul>
+
+        <h3>Goals for this semester</h3>
+        <ol>
+          <li>Host my portfolio on my own website</li>
+          <li>Read more books</li>
+          <li>Score well in all subjects</li>
+        </ol>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+
+        <form method="post">
+          <p>
+            <label for="fullname">Full name:</label>
+            <input type="text" id="fullname" name="fullname" required />
+          </p>
+
+          <p>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required />
+          </p>
+
+          <p>
+            <label for="phone">Phone:</label>
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              pattern="[0-9]{10}"
+              maxlength="10"
+              title="Enter exactly 10 digits"
+              required
+            />
+          </p>
+
+          <fieldset>
+            <legend>Gender</legend>
+            <input type="radio" id="male" name="gender" value="male" />
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="female" />
+            <label for="female">Female</label>
+            <input type="radio" id="other" name="gender" value="other" />
+            <label for="other">Other</label>
+          </fieldset>
+
+          <p>
+            <label for="program">Program:</label>
+            <select id="program" name="program" required>
+              <option value="">-- Select --</option>
+              <option value="bct">BCT</option>
+              <option value="bce">BCE</option>
+              <option value="bei">BEI</option>
+            </select>
+          </p>
+
+          <fieldset>
+            <legend>Interests</legend>
+
+            <input
+              type="checkbox"
+              id="frontend"
+              name="interests"
+              value="frontend"
+            />
+            <label for="frontend">Frontend</label>
+
+            <input
+              type="checkbox"
+              id="backend"
+              name="interests"
+              value="backend"
+            />
+            <label for="backend">Backend</label>
+
+            <input
+              type="checkbox"
+              id="design"
+              name="interests"
+              value="design"
+            />
+            <label for="design">Design</label>
+          </fieldset>
+
+          <p>
+            <label for="message">Message:</label>
+            <textarea id="message" name="message"></textarea>
+          </p>
+
+          <p>
+            <button type="submit">Send</button>
+          </p>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        &copy; 2026 Praphul. All rights reserved. |
+        <a href="#top">Back to top</a>
+      </p>
+    </footer>
+  </body>
+</html>
