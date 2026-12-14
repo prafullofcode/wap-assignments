@@ -1,0 +1,208 @@
+* {
+  box-sizing: border-box; /* width wrap solve */
+  margin: 0; /* defult all elements margin  */
+  padding: 0; /* default all elements padding  */
+}
+
+/*body styles */
+body {
+  font-family:
+    "Space Grotesk", sans-serif; /* font along with fallback after comma" */
+  line-height: 145%; /* height of text 1.45 times the font size*/
+  background-color: #f3f5f0;
+  color: #1f2a21; /* color is for text color */
+}
+
+header {
+  width: 100%;
+  text-align: center; /* aligns text to center */
+  background-color: #e8ede3;
+  border-bottom: 1px solid #d3dccb;
+  padding: 30px 30px 10px; /* padding for top right and bottom */
+  /* left atuomatic 30px*/
+  margin-bottom: 15px;
+}
+
+h1,
+h2,
+h3 {
+  color: #3f7d58;
+}
+
+.hero-text {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+nav {
+  display: flex;
+  justify-content: center; /* align centr main axis */
+  gap: 20px;
+  padding-top: 15px;
+}
+
+nav a {
+  text-decoration: none; /* removes underline */
+  color: #7b8a7e;
+  padding: 10px;
+  border-bottom: 2px solid transparent;
+  transition: border-bottom 100ms ease-in; /* for smoother transition animation */
+}
+
+/* hover effect usnig hover pseudo class*/
+nav a:hover {
+  color: #3f7d58;
+  border-bottom: 2px solid #3f7d58;
+}
+main {
+  margin: 0 auto; /* margin auto for left and right centres it*/
+  max-width: 1000px;
+}
+
+/* content div css purpose */
+
+.content {
+  margin: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+section {
+  background-color: #e8ede3;
+  border: 1px solid #d3dccb;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  border-radius: 10px; /* adds */
+}
+
+.about_wrapper {
+  display: flex;
+  justify-content: space-around; /* equal space around each child */
+  gap: 40px;
+  align-items: center; /* center aligned in secondary */
+  flex-wrap: wrap; /* wraps content below */
+}
+
+.profile_image {
+  max-width: 30%;
+  min-width: 200px;
+  border-radius: 50%;
+}
+.about_text {
+  flex: 1;
+  min-width: 250px;
+}
+.education_table {
+  border-collapse: collapse; /* two lines in table border appear as one collapsing upon one another */
+  border-color: #3f7d58;
+}
+
+.education_table_heading {
+  background-color: #3f7d58;
+  padding: 10px;
+  color: white;
+}
+
+.education_table_cell {
+  padding: 10px;
+}
+
+.interests_wrapper {
+  display: flex;
+  justify-content: space-around; /*equal space around children */
+  padding: 20px;
+  flex-wrap: wrap; /* wraps down on smaller screens */
+  gap: 25px;
+}
+
+.hobbies,
+.goals {
+  flex: 1; /* this is flex shorthand , flex : <grow> <shrink> <basis>; the flex grow makes element grow to occupy all available space  eg - flex : 1 0 auto ; */
+}
+
+.contact_form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.field_input {
+  height: 25px;
+  width: 100%;
+  margin-top: 10px;
+  padding: 15px;
+  font-size: 16px;
+  color: #1f2a21;
+  border: 1px solid transparent;
+  border-radius: 10px;
+}
+
+.input_fieldset {
+  display: flex;
+  justify-content: left;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 30px;
+  border-radius: 10px;
+  border-color: #d3dccb;
+}
+
+.form_control:focus {
+  outline: 3px solid #2f6444;
+}
+
+.form_select {
+  width: 100%;
+  height: 30px;
+  padding: 5px 15px;
+  border-radius: 10px;
+}
+
+.form_textarea {
+  width: 100%;
+  height: 80px;
+  margin-top: 10px;
+  border-radius: 10px;
+}
+
+.form_button {
+  padding: 10px 15px;
+  border-radius: 10px;
+  border: 2px solid black;
+  transition: all 100ms ease-in;
+  background-color: #2f6444;
+  border: 2px solid #d3dccb;
+  color: white;
+  font-weight: bold;
+}
+
+.form_button:hover {
+  background-color: #3f7d58;
+  cursor: pointer;
+}
+
+.form_button:focus {
+  outline: 2px solid black;
+}
+
+footer {
+  width: 100%;
+  text-align: center;
+  background-color: #e8ede3;
+  border: 1px solid #d3dccb;
+  padding: 40px;
+}
+
+footer a {
+  text-decoration: none;
+  color: #7b8a7e;
+}
+
+footer a:hover {
+  color: #2f6444;
+  font-weight: bolder;
+}
